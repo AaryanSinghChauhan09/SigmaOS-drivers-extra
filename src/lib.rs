@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-mint-drivers-extra: mint drivers extra component model.
 //!
 //! Real implementation: drivers, events, validation, deterministic storage.

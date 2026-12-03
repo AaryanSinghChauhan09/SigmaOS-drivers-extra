@@ -1,6 +1,6 @@
 # SigmaOS-mint-drivers-extra
 
-Extra drivers for SigmaOS inspired by Linux Mint
+Extra drivers for SigmaOS SigmaOS-native component
 
 - **Category:** Drivers & Hardware
 - **Engine:** driver_manager
