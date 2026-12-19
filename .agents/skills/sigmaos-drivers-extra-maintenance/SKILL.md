@@ -1,6 +1,6 @@
 ---
 name: sigmaos-drivers-extra-maintenance
-description: Maintain SigmaOS-drivers-extra (system): Extra drivers for SigmaOS
+description: "Maintain SigmaOS-drivers-extra (system): Extra drivers for SigmaOS"
 ---
 
 # SigmaOS-drivers-extra Maintenance & Parity Skill
