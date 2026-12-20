@@ -1,6 +1,6 @@
 # SigmaOS-drivers-extra
 
-Extra drivers for SigmaOS SigmaOS-native component
+Extra drivers for SigmaOS.
 
 ## Overview
 
