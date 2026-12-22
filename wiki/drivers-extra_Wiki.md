@@ -6,7 +6,7 @@ Extra drivers for SigmaOS
 
 SigmaOS-drivers-extra is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-drivers-extra`
 
 **Depends on:** `SigmaOS-system`
 
